@@ -1,0 +1,43 @@
+name: todo_app
+description: A simple todo app for CW3 — add/delete/toggle tasks with priorities and persistence.
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+# The following section lists dependencies your app needs.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Common icons for iOS look
+  cupertino_icons: ^1.0.8
+
+  # For storing tasks locally (simple key-value persistence)
+  shared_preferences: ^2.4.0
+
+  # For generating unique IDs for tasks
+  uuid: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lint rules for Flutter projects
+  flutter_lints: ^2.0.0
+
+# Enable asset bundling (fonts, images). Keep empty if none are required.
+flutter:
+  uses-material-design: true
+
+  # Example: to include app icons or images, add them here:
+  # assets:
+  #   - assets/images/
+
+  # If you add custom fonts, declare them here:
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: assets/fonts/Roboto-Regular.ttf
